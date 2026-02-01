@@ -1,0 +1,7 @@
+{
+  "name": "",
+  "database": {
+    "host": "localhost",
+    "port": 99999
+  }
+}

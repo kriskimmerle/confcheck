@@ -1,0 +1,19 @@
+# YAML pitfall examples
+name: myapp
+version: 1.0.0
+
+countries:
+  - US
+  - GB
+  - NO     # Norway problem!
+  - DE
+
+settings:
+  debug: yes     # truthy trap
+  verbose: off   # truthy trap
+  enabled: on    # truthy trap
+
+database:
+  host: localhost
+  port: 5432
+  password: null   # this is actually null, not the string "null"

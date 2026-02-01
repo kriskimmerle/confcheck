@@ -1,0 +1,11 @@
+[project]
+name = "myapp"
+version = "1.0.0"
+description = "A sample project"
+
+[project.urls]
+Homepage = "https://example.com"
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
